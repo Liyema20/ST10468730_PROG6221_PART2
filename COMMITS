@@ -1,0 +1,15 @@
+## Commit History
+
+(New emergency response team set up for WPF structure)
+Fully utilised UsersStore to create a Login and Registration system.Fully applied UsersStore to provide for a Login and Registration system.
+Added password validation and hashing (PBKDF2)
+* Designed ChatBotEngine and simple response mechanism
+Used and enhanced KeywordResponder for cyber security topics.Used and improved KeywordResponder for cyber security topics.
+* Included some keywords (scam, email, attack, data, security, hack).
+Enhanced with enhanced wisdom of tens of chatbots and associated keywords detection.
+Added conversation memory system with save/load.
+Used Text-to-Speech (TTS) feature
+Entered, configured and tested various UI themes (Dark Neon, Sunset, Ocean)
+* Enabled user sensitive reports which help them in defining reports, displaying customization options, and modifying the documents' voice, volume, rate, and welcome message.
+Read and played chat message support as part of the export functionality
+General UI tweaks and bug fixes
